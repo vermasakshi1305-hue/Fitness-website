@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FitSakshi — Yoga & Gym for PCOS/PCOD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#0077ff;
+      --muted:#6b7280;
+      --bg:#ffffff;
+      --card:#f8fafc;
+      --radius:14px;
+      --shadow: 0 6px 20px rgba(16,24,40,0.08);
+      --glass: rgba(255,255,255,0.6);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Arial; background:var(--bg); color:#0f172a; -webkit-font-smoothing:antialiased}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 40px;border-bottom:1px solid #eef2f7}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .mark{width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#00c2ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700;box-shadow:var(--shadow)}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 460px;gap:32px;align-items:center;padding:56px 40px}
+    .hero .left h1{font-size:40px;margin:0 0 12px}
+    .hero .left p{color:var(--muted);margin:0 0 18px}
+
+    .plans{display:flex;gap:18px;margin-top:20px}
+    .plan{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow);flex:1}
+    .plan h3{margin:0 0 8px}
+    .price{font-size:22px;color:var(--accent);font-weight:700}
+    .buy{display:inline-block;margin-top:12px;padding:10px 12px;border-radius:10px;background:#0ea5a2;color:white;text-decoration:none;font-weight:700}
+
+    .hero .right{background:linear-gradient(180deg,rgba(0,119,255,0.08),rgba(0,199,255,0.04));padding:18px;border-radius:16px;border:1px solid rgba(3,7,18,0.04);box-shadow:0 10px 30px rgba(3,7,18,0.04)}
+    .trainer{display:flex;gap:12px;align-items:center}
+    .trainer img{width:80px;height:80px;border-radius:12px;object-fit:cover}
+
+    /* SECTIONS */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:40px}
+    .card{background:white;border-radius:12px;padding:20px;border:1px solid #eef2f7;box-shadow:var(--shadow)}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+    .card h4{margin:12px 0 6px}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* Motivational strip */
+    .quotes{margin:30px 40px;padding:26px;border-radius:12px;background:linear-gradient(90deg,#fff7ed,#ecfeff);display:flex;gap:18px;align-items:center}
+    .q{font-weight:600;color:#111827}
+    .q small{display:block;color:var(--muted);font-weight:400}
+
+    footer{padding:30px 40px;color:var(--muted);border-top:1px solid #eef2f7}
+
+    /* responsive */
+    @media (max-width:1000px){.hero{grid-template-columns:1fr 360px}}
+    @media (max-width:840px){.grid{grid-template-columns:repeat(2,1fr)}header{padding:14px} .hero{grid-template-columns:1fr} .hero .right{order:-1}}
+    @media (max-width:520px){.grid{grid-template-columns:1fr;padding:20px}.hero{padding:22px} .logo .title{display:none} nav a{display:none}}
+
+    /* small animations */
+    .float{animation:float 6s ease-in-out infinite}
+    @keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-10px)}100%{transform:translateY(0)}}
+
+    /* particles canvas */
+    #waves{position:fixed;right:0;bottom:0;left:0;top:0;z-index:-1;pointer-events:none;opacity:0.12}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><div class="mark">FS</div><div><div style="font-weight:700">FitSakshi</div><div style="font-size:12px;color:var(--muted)">Yoga • Gym • PCOS / PCOD Programs</div></div></div>
+  <nav>
+    <a href="#programs">Programs</a>
+    <a href="#plans">Plans</a>
+    <a href="#trainers">Trainers</a>
+    <a class="cta" href="#plans">Subscribe</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="left">
+    <h1>Get Fit, Feel Balanced — Programs for PCOS / PCOD & General Fitness</h1>
+    <p>Tailored yoga routines, gym plans and lifestyle coaching designed for women dealing with PCOS/PCOD. Join live training, follow guided routines, and get nutrition tips.</p>
+
+    <div class="plans">
+      <div class="plan">
+        <h3>Premium Pack</h3>
+        <div class="price">₹5,000 / month</div>
+        <div class="muted">Live training + diet + monthly check-in</div>
+        <a href="#" class="buy" data-plan="premium">Buy Now</a>
+      </div>
+
+      <div class="plan">
+        <h3>Starter Pack</h3>
+        <div class="price">₹2,000 / month</div>
+        <div class="muted">Recorded sessions + community support</div>
+        <a href="#" class="buy" data-plan="starter">Buy Now</a>
+      </div>
+    </div>
+
+    <p style="margin-top:18px;color:var(--muted)">30-day money-back guarantee • Cancel anytime</p>
+  </div>
+
+  <div class="right float">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+      <div class="trainer">
+        <img src="https://images.unsplash.com/photo-1579758629930-0373f3b3c6f3?auto=format&fit=crop&w=500&q=60" alt="trainer">
+        <div style="text-align:left">
+          <div style="font-weight:700">Sakshi Sharma</div>
+          <div style="font-size:13px;color:var(--muted)">Certified Yoga & Fitness Coach</div>
+        </div>
+      </div>
+      <div style="text-align:right">
+        <div style="font-weight:700;color:var(--accent);font-size:18px">Join Live</div>
+        <div style="font-size:12px;color:var(--muted)">Next batch: Mon & Wed</div>
+      </div>
+    </div>
+
+    <div style="margin-top:18px;background:linear-gradient(180deg,#fff,#f8fafc);padding:12px;border-radius:10px">
+      <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=800&q=60" style="width:100%;border-radius:8px;object-fit:cover" alt="yoga" />
+    </div>
+  </div>
+</section>
+
+<section id="programs" style="padding:24px 40px">
+  <h2 style="margin:0 0 18px">Programs</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1554284126-aa88f22d8d2f?auto=format&fit=crop&w=800&q=60" alt="yoga">
+      <h4>Yoga for PCOS / PCOD</h4>
+      <div class="muted">Gentle asanas, breathwork & hormonal balance routines.</div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1546483879-2f7f4f857de3?auto=format&fit=crop&w=800&q=60" alt="gym">
+      <h4>Gym Strength Training</h4>
+      <div class="muted">Beginner to advanced strength plans with technique coaching.</div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001d5?auto=format&fit=crop&w=800&q=60" alt="diet">
+      <h4>Nutrition Coaching</h4>
+      <div class="muted">Personalized meal plans to complement training and hormonal health.</div>
+    </div>
+  </div>
+</section>
+
+<section id="trainers" style="padding:24px 40px">
+  <h2 style="margin:0 0 18px">Meet Our Coaches</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=60" alt="coach1">
+      <h4>Sakshi Sharma</h4>
+      <div class="muted">Yoga & PCOS specialist</div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e8b?auto=format&fit=crop&w=800&q=60" alt="coach2">
+      <h4>Rohan Verma</h4>
+      <div class="muted">Strength & conditioning coach</div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981d?auto=format&fit=crop&w=800&q=60" alt="coach3">
+      <h4>Neha Patel</h4>
+      <div class="muted">Nutritionist</div>
+    </div>
+  </div>
+</section>
+
+<div class="quotes">
+  <div style="flex:1"><div class="q">"Small consistent steps create huge changes."<small>— Start today, not tomorrow</small></div></div>
+  <div style="flex:1"><div class="q">"Your body can do it. It’s time to convince your mind."<small>— Keep going</small></div></div>
+  <div style="flex:1"><div class="q">"Progress over perfection."<small>— Celebrate each win</small></div></div>
+</div>
+
+<section id="plans" style="padding:24px 40px">
+  <h2 style="margin:0 0 18px">Subscription Plans</h2>
+  <div class="grid">
+    <div class="card">
+      <h4>Monthly — Starter</h4>
+      <div class="price" style="font-size:22px;color:var(--accent);font-weight:700;margin-top:8px">₹2,000</div>
+      <div class="muted" style="margin-top:8px">Recorded sessions • Community support</div>
+      <a class="buy" href="#" data-plan="starter" style="margin-top:12px;display:inline-block">Buy Now</a>
+    </div>
+    <div class="card">
+      <h4>Monthly — Premium</h4>
+      <div class="price" style="font-size:22px;color:var(--accent);font-weight:700;margin-top:8px">₹5,000</div>
+      <div class="muted" style="margin-top:8px">Live classes • Diet plan • 1:1 coach</div>
+      <a class="buy" href="#" data-plan="premium" style="margin-top:12px;display:inline-block">Buy Now</a>
+    </div>
+    <div class="card">
+      <h4>3-Months — Transform</h4>
+      <div class="price" style="font-size:22px;color:var(--accent);font-weight:700;margin-top:8px">₹12,000</div>
+      <div class="muted" style="margin-top:8px">Best value • Full program + check-ins</div>
+      <a class="buy" href="#" data-plan="transform" style="margin-top:12px;display:inline-block">Buy Now</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap">
+    <div>© 2025 FitSakshi • All rights reserved</div>
+    <div style="color:var(--muted)">Contact: hello@fitsakshi.example</div>
+  </div>
+</footer>
+
+<!-- Waves canvas for subtle animation -->
+<canvas id="waves"></canvas>
+
+<script>
+  // Buy button simulation
+  document.querySelectorAll('.buy').forEach(btn=>{
+    btn.addEventListener('click',e=>{
+      e.preventDefault();
+      const plan = btn.dataset.plan || 'starter';
+      const confirmBuy = confirm('Buy '+plan+' plan?');
+      if(confirmBuy){
+        alert('Thank you! Payment simulated. We\'ll contact you at hello@fitsakshi.example');
+      }
+    })
+  })
+
+  // Simple waves animation on canvas
+  const canvas = document.getElementById('waves');
+  const ctx = canvas.getContext('2d');
+  function resize(){
+    canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  }
+  window.addEventListener('resize', resize); resize();
+
+  let t=0;
+  function wave(){
+    t+=0.02; ctx.clearRect(0,0,canvas.width,canvas.height);
+    for(let i=0;i<3;i++){
+      ctx.beginPath();
+      ctx.moveTo(0, canvas.height/2);
+      for(let x=0;x<=canvas.width;x+=20){
+        const y = canvas.height/2 + Math.sin((x*0.01)+t*(1+i*0.6))*(40 + i*20) + i*60;
+        ctx.lineTo(x,y);
+      }
+      ctx.lineTo(canvas.width, canvas.height); ctx.lineTo(0, canvas.height); ctx.closePath();
+      ctx.fillStyle = ['rgba(0,119,255,0.04)','rgba(0,199,255,0.03)','rgba(0,119,255,0.02)'][i];
+      ctx.fill();
+    }
+    requestAnimationFrame(wave);
+  }
+  wave();
+</script>
+</body>
+</html>
